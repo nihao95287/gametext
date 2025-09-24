@@ -1,0 +1,962 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="源.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\deps\getopt.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\deps\tinycthread.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\boing.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\gears.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\heightmap.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\offscreen.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\particles.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\sharing.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\splitview.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\triangle-opengl.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\triangle-opengles.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\wave.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\examples\windows.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\cocoa_time.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\context.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\egl_context.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\glx_context.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\init.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\input.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\linux_joystick.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\monitor.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\null_init.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\null_joystick.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\null_monitor.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\null_window.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\osmesa_context.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\platform.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\posix_module.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\posix_poll.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\posix_thread.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\posix_time.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\vulkan.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\wgl_context.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\win32_init.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\win32_joystick.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\win32_module.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\win32_monitor.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\win32_thread.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\win32_time.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\win32_window.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\window.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\wl_init.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\wl_monitor.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\wl_window.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\x11_init.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\x11_monitor.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\x11_window.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\src\xkb_unicode.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\allocator.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\clipboard.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\cursor.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\empty.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\events.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\gamma.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\glfwinfo.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\icon.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\iconify.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\inputlag.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\joysticks.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\monitors.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\msaa.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\reopen.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\tearing.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\threads.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\timeout.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\title.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\triangle-vulkan.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glfw\tests\window.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_glfw.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_opengl3.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\egl_x11\egl_x11.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\vulkan_tri_glfw\vulkan_tri_glfw.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\egl_gles2_glfw_emscripten.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\gl_glfw.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\gl_glfw_on_demand.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\gl_sdl2.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\gles2_glfw_emscripten.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\glut.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\glx.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\glx_modern.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c\wgl.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c++\multiwin_mx\multiwin_mx.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c++\hellowindow2.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c++\hellowindow2_macro.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\example\c++\hellowindow2_mx.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\egl\alias\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\egl\default\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\egl\default\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\egl\header-only\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\egl\on-demand\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\egl\on-demand\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\alias\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\alias\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\alias\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\alias\004\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\alias\005\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\alias\006\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\alias\007\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\debug\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\debug\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\debug\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\debug\004\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\debug\005\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\debug\006\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\default\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\default\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\default\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\default\004\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\default\005\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\default\006\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\default\007\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only\004\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only\005\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only\006\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only+mx\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only+mx\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only+mx\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only+mx\004\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only+mx\005\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only+mx\006\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\header-only+mx\007\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\mx+mx-global\001\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\mx+mx-global\002\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\mx+mx-global\003\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\mx+mx-global\004\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\mx+mx-global\005\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\mx+mx-global\006\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\mx+mx-global\007\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\mx+mx-global\008\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\on-demand\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gl\on-demand\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles1\default\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles1\default\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles1\on-demand\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles1\on-demand\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles2\alias\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles2\default\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles2\default\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles2\default\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles2\default\004\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles2\default\005\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles2\on-demand\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\gles2\on-demand\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\glx\alias\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\glx\default\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\glx\default\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\glx\default\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\glx\header-only\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\glx\header-only\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\glx\on-demand\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\glx\on-demand\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\alias\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\alias\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\debug\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\default\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\default\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\default\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\default\004\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\default\005\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\default\006\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\header-only\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\header-only\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\header-only+mx\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\header-only+mx\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\mx+mx-global\001\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\mx+mx-global\002\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\on-demand\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\compile\vulkan\on-demand\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\parse\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\parse\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\parse\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\parse\004\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\debug\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\default\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\default\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\default\003\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\mx\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\mx\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\mx\003\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\mx\004\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\mx\005\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\mx\006\test_disabled.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\on-demand\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\on-demand\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\on-demand+debug\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\gl\on-demand+debug\002\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\test\c\run\wgl\default\001\test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_allegro5.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_android.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_dx9.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_dx10.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_dx11.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_dx12.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_glut.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_opengl2.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_sdl2.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_sdl3.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_sdlgpu3.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_sdlrenderer2.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_sdlrenderer3.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_vulkan.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_wgpu.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\backends\imgui_impl_win32.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_allegro5\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_android_opengl3\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_glfw_opengl2\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_glfw_opengl3\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_glfw_vulkan\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_glfw_wgpu\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_glut_opengl2\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_null\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_sdl2_directx11\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_sdl2_opengl2\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_sdl2_opengl3\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_sdl2_sdlrenderer2\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_sdl2_vulkan\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_sdl3_opengl3\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_sdl3_sdlgpu3\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_sdl3_sdlrenderer3\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_sdl3_vulkan\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_win32_directx9\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_win32_directx10\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_win32_directx11\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_win32_directx12\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_win32_opengl3\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\example_win32_vulkan\main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\examples\libs\usynergy\uSynergy.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\misc\cpp\imgui_stdlib.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\misc\fonts\binary_to_compressed_c.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\misc\freetype\imgui_freetype.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_demo.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_draw.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_tables.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_widgets.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="vendor\glad\glad\glad\glad.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glad\glad\KHR\khrplatform.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\include\GLFW\glfw3.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\include\GLFW\glfw3native.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\glad\gl.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\glad\gles2.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\glad\vulkan.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\mingw\_mingw_dxhelper.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\mingw\dinput.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\mingw\xinput.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\getopt.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\linmath.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\nuklear.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\nuklear_glfw_gl2.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\stb_image_write.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\deps\tinycthread.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\cocoa_joystick.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\cocoa_platform.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\cocoa_time.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\internal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\linux_joystick.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\mappings.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\null_joystick.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\null_platform.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\platform.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\posix_poll.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\posix_thread.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\posix_time.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\win32_joystick.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\win32_platform.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\win32_thread.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\win32_time.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\wl_platform.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\x11_platform.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glfw\src\xkb_unicode.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_glfw.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_opengl3.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_opengl3_loader.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_allegro5.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_android.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_dx9.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_dx10.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_dx11.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_dx12.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_glut.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_metal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_opengl2.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_osx.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_sdl2.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_sdl3.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_sdlgpu3.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_sdlgpu3_shaders.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_sdlrenderer2.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_sdlrenderer3.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_vulkan.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_wgpu.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\backends\imgui_impl_win32.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\examples\example_allegro5\imconfig_allegro5.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\examples\libs\emscripten\emscripten_mainloop_stub.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\examples\libs\glfw\include\GLFW\glfw3.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\examples\libs\glfw\include\GLFW\glfw3native.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\examples\libs\usynergy\uSynergy.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\misc\cpp\imgui_stdlib.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\misc\freetype\imgui_freetype.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\misc\single_file\imgui_single_file.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imconfig.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui_internal.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imstb_rectpack.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imstb_textedit.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imstb_truetype.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="vendor\glfw\docs\footer.html" />
+    <None Include="vendor\glfw\docs\header.html" />
+    <None Include="vendor\imgui\examples\example_glfw_wgpu\web\index.html" />
+    <None Include="vendor\imgui\examples\libs\emscripten\shell_minimal.html" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="vendor\glfw\examples\glfw.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

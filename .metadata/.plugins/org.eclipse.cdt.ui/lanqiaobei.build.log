@@ -1,0 +1,9 @@
+21:00:54 **** 项目lanqiaobei配置Debug的重新构建 ****
+信息：构建使用了内部构建器
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -o lanqiaobei.1.o "..\\lanqiaobei.1.cpp" 
+g++ -o lanqiaobei lanqiaobei.1.o 
+D:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/14.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: D:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/14.2.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-crtexewin.o):crtexewin.c:(.text.startup+0xbd): undefined reference to `WinMain'
+collect2.exe: error: ld returned 1 exit status
+
+21:00:54 构建失败。 2 错误，0 警告。 (使用234ms)
+
